@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X-Wing in Sudoku, explained step by step | ZugZug Labs</title>
+  <meta name="description" content="How the X-Wing Sudoku technique works: find a digit that fits only two cells in two rows, line them up, and clear it from the columns. With a worked example and how to spot it.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="index.html">Sudoku techniques</a> · ZugZug Labs</p>
+    <h1>X-Wing in Sudoku, explained step by step</h1>
+    <p>X-Wing is usually the first "advanced" technique players meet once singles, pairs and pointing stop being enough. It sounds hard, but it rests on one simple idea: a digit has to go somewhere in every row and every column.</p>
+
+    <h2>The pattern</h2>
+    <p>Pick one digit, say 7. Look for two rows where 7 can go in exactly two cells, and where those two cells sit in the same two columns in both rows. The four cells form the corners of a rectangle.</p>
+    <p>In the first row, 7 goes in one of its two corners. Whichever corner it takes, the second row must use the other column, because the two 7s cannot share a column. So the two 7s of those rows always end up on opposite corners of the rectangle, and between them they fill both columns.</p>
+    <p>That means no other cell in those two columns can be a 7. You can remove 7 from every pencil mark in those columns outside the four corners.</p>
+
+    <h2>A worked example</h2>
+    <p>Say 7 can only go in columns 2 and 6 in row 3, and also only in columns 2 and 6 in row 8. Those four cells (r3c2, r3c6, r8c2, r8c6) are your X-Wing. Either row 3 takes 7 in column 2 and row 8 takes it in column 6, or the other way round. In both cases, columns 2 and 6 each get their 7 from rows 3 and 8. Any 7 pencilled in r1c2, r5c6 or anywhere else in those two columns can be erased.</p>
+    <p>The same works turned on its side: two columns where a digit fits only in the same two rows lets you clear that digit from the rest of those two rows.</p>
+
+    <h2>How to spot one</h2>
+    <ul>
+      <li>Work one digit at a time. Scan each row and note the rows where that digit has exactly two places left.</li>
+      <li>Compare those rows: you want two with the same pair of columns.</li>
+      <li>Check the columns for pencil marks of that digit outside the four corners. If there are none, the X-Wing is real but gives you nothing yet.</li>
+      <li>Keep your pencil marks complete. X-Wings are almost impossible to see with partial notes.</li>
+    </ul>
+
+    <h2>Common mistakes</h2>
+    <ul>
+      <li>Using rows where the digit has three places. Both rows must have exactly two.</li>
+      <li>Clearing the digit from the rows instead of the columns. When the pattern is found in rows, the eliminations happen in the columns, and the other way round.</li>
+      <li>Mixing two digits. All four corners are about the same digit.</li>
+    </ul>
+
+    <h2>Where it leads</h2>
+    <p>X-Wing is the two-row member of a family. With three rows and three columns the same logic is called Swordfish, and with four it is Jellyfish. If you are comfortable with X-Wing, Swordfish is the natural next step.</p>
+
+    <h2>Practise it</h2>
+    <p>Our free Android app, <strong>Sudoku: Daily Logic Puzzles</strong>, grades every puzzle by the techniques it needs and can be solved by logic alone, with no guessing. X-Wing appears from the Hard level, and when you ask for a hint it reads your own pencil marks, names the technique and explains the step. No ads, and it works offline.</p>
+    <p><a href="https://play.google.com/store/apps/details?id=com.zugzuglab.sudoku&amp;referrer=utm_source%3Dzugzuglabs_site%26utm_medium%3Dguide%26utm_campaign%3Dxwing">Get it on Google Play</a></p>
+  </main>
+</body>
+</html>
