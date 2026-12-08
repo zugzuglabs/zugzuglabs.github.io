@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hidden Pair in Sudoku, explained step by step | ZugZug Labs</title>
+  <meta name="description" content="How the Hidden Pair Sudoku technique works: find two digits that fit only the same two cells of a row, column or box, and clear every other candidate from those cells. With a worked example and how to spot it.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="index.html">Sudoku techniques</a> · ZugZug Labs</p>
+    <h1>Hidden Pair in Sudoku, explained step by step</h1>
+    <p>A Hidden Pair is the quiet cousin of the Naked Pair. A Naked Pair is easy to see: two cells showing the same two candidates. A Hidden Pair is the same pattern buried under extra pencil marks, which is why players walk past it for years.</p>
+
+    <h2>The pattern</h2>
+    <p>Pick a row, a column or a box. Look for two digits that each fit in exactly two cells of that unit, and in the same two cells. Those two cells may carry other candidates too; that is what hides the pair.</p>
+    <p>Each of the two digits has to go somewhere in the unit, and it only has those two cells. Two digits, two cells: between them they fill both cells. So nothing else can go there, and every other candidate in those two cells can be erased.</p>
+    <p>Once you have cleaned them up, the two cells show just the pair, and you are looking at an ordinary Naked Pair.</p>
+
+    <h2>A worked example</h2>
+    <p>Say that in row 4 the digits 3 and 8 can only go in r4c2 and r4c7. The pencil marks read 1 3 6 8 in r4c2 and 3 5 8 in r4c7. Whichever way round they end up, 3 and 8 take those two cells, so 1 and 6 leave r4c2 and 5 leaves r4c7. Both cells now read 3 8.</p>
+    <p>Often the eliminations unlock something nearby: if 6 had only two places in column 2, r4c2 and one other cell, that other cell is now the only place for a 6.</p>
+
+    <h2>How to spot one</h2>
+    <ul>
+      <li>Work one unit at a time, and count places, not candidates: for each missing digit, how many cells can still take it?</li>
+      <li>Note the digits with exactly two places. If two of them share the same two cells, you have a Hidden Pair.</li>
+      <li>Boxes are the best place to start: a crowded box with few digits missing often hides one.</li>
+      <li>Keep your pencil marks complete. With partial notes a digit can look confined when it is not.</li>
+    </ul>
+
+    <h2>Common mistakes</h2>
+    <ul>
+      <li>Using a digit with three places. Both digits must fit in exactly two cells, the same two.</li>
+      <li>Erasing the pair from other cells. A Hidden Pair clears the other candidates inside its two cells; it is the Naked Pair, afterwards, that clears the two digits from the rest of the unit.</li>
+      <li>Mixing units. All the counting happens inside one row, one column or one box.</li>
+    </ul>
+
+    <h2>Where it leads</h2>
+    <p>With three digits confined to the same three cells the logic is a Hidden Triple. Hidden Pairs and Triples are the same idea as Naked ones seen from the digits' side instead of the cells' side.</p>
+
+    <h2>Practise it</h2>
+    <p>Our free Android app, <strong>Sudoku: Logic, No Guessing</strong>, grades every puzzle by the techniques it needs and can be solved by logic alone, with no guessing. Hidden Pairs appear from the Hard level, and when you ask for a hint it reads your own pencil marks, names the technique and explains the step. No ads, and it works offline.</p>
+    <p><a href="https://play.google.com/store/apps/details?id=com.zugzuglab.sudoku&amp;referrer=utm_source%3Dzugzuglabs_site%26utm_medium%3Dguide%26utm_campaign%3Dhiddenpair">Get it on Google Play</a></p>
+  </main>
+</body>
+</html>
