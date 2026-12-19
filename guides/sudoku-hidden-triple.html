@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hidden Triple in Sudoku, explained step by step | ZugZug Labs</title>
+  <meta name="description" content="How the Hidden Triple Sudoku technique works: find three digits that fit only the same three cells of a row, column or box, and clear every other candidate from those cells. With a worked example and how to spot it.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="index.html">Sudoku techniques</a> · ZugZug Labs</p>
+    <h1>Hidden Triple in Sudoku, explained step by step</h1>
+    <p>A Hidden Triple is the Hidden Pair with one more digit. It looks intimidating, but the idea is the same: a few digits have nowhere else to go, so the cells they are stuck in cannot hold anything else.</p>
+
+    <h2>The pattern</h2>
+    <p>Pick a row, a column or a box. Find three digits whose possible places in that unit all sit inside the same three cells. Those three cells usually carry other candidates as well; that is what hides the triple.</p>
+    <p>Three digits, three cells, and the digits have no other home in the unit. Between them they must fill all three cells, so no other digit can go there and every other candidate in those three cells can be erased.</p>
+    <p>One thing trips people up: you do not need each digit to appear in all three cells. A digit may fit in only two of the three, or in all three. What counts is that none of the three digits fits anywhere else in the unit.</p>
+
+    <h2>A worked example</h2>
+    <p>Say that in row 7 the digits 2, 5 and 9 can only go in r7c1, r7c4 and r7c8. The pencil marks read:</p>
+    <ul>
+      <li>r7c1: 2 5 7</li>
+      <li>r7c4: 1 5 8 9</li>
+      <li>r7c8: 2 4 6 9</li>
+    </ul>
+    <p>The digits 2, 5 and 9 take those three cells between them, so 7 leaves r7c1, 1 and 8 leave r7c4, and 4 and 6 leave r7c8. The cells now read 2 5, 5 9 and 2 9. Notice that no cell holds all three digits; the triple still works.</p>
+    <p>After the clean-up you are looking at an ordinary Naked Triple, which in turn lets you remove 2, 5 and 9 from the rest of row 7 if any of them are still pencilled there.</p>
+
+    <h2>How to spot one</h2>
+    <ul>
+      <li>Work one unit at a time and count places, not candidates: for each missing digit, in which cells can it still go?</li>
+      <li>List the digits with two or three places. Look for three of them whose places together cover only three cells.</li>
+      <li>Check for a Hidden Pair first. If two digits share the same two cells, that is simpler, and it is easy to miss while hunting for triples.</li>
+      <li>Boxes with only four or five digits missing are the best hunting ground: fewer digits, so fewer combinations to test.</li>
+      <li>Keep your pencil marks complete. With partial notes a digit can look confined when it is not.</li>
+    </ul>
+
+    <h2>Common mistakes</h2>
+    <ul>
+      <li>Including a digit that has a fourth place. All the places of each of the three digits must fall inside the same three cells.</li>
+      <li>Erasing the triple digits from other cells. A Hidden Triple clears the other candidates inside its three cells; the Naked Triple you are left with is what clears the three digits from the rest of the unit.</li>
+      <li>Expecting every cell to show all three digits. They rarely do.</li>
+      <li>Mixing units. All the counting happens inside one row, one column or one box.</li>
+    </ul>
+
+    <h2>Where it leads</h2>
+    <p>Hidden Triples are the digit-side mirror of Naked Triples. Beyond them the same idea runs to four digits, though a quad is rarely worth hunting for by hand. Patterns that cross several units, such as X-Wing and Swordfish, are the next step up.</p>
+
+    <h2>Practise it</h2>
+    <p>Our free Android app, <strong>Sudoku: Logic, No Guessing</strong>, grades every puzzle by the techniques it needs and can be solved by logic alone, with no guessing. Hidden Triples appear from the Hard level, and when you ask for a hint it reads your own pencil marks, names the technique and explains the step. No ads, and it works offline.</p>
+    <p><a href="https://play.google.com/store/apps/details?id=com.zugzuglab.sudoku&amp;referrer=utm_source%3Dzugzuglabs_site%26utm_medium%3Dguide%26utm_campaign%3Dhiddentriple">Get it on Google Play</a></p>
+  </main>
+</body>
+</html>
