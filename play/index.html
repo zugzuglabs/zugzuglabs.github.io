@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Sudoku: Logic, No Guessing</title>
+    <meta name="description" content="Play Sudoku: Logic, No Guessing in your browser. Ad-free, a daily challenge, and hints that explain the next step. No account needed." />
+    <link rel="canonical" href="https://zugzuglabs.github.io/play/" />
+    <link rel="icon" type="image/png" href="/play/favicon.png" />
+    <link rel="apple-touch-icon" href="/play/apple-touch-icon.png" />
+    <meta property="og:title" content="Sudoku: Logic, No Guessing" />
+    <meta property="og:description" content="Play in your browser. Ad-free, with a daily challenge and hints that explain the next step." />
+    <meta property="og:url" content="https://zugzuglabs.github.io/play/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://zugzuglabs.github.io/play/apple-touch-icon.png" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        overflow: hidden;
+        background: #f3f3fb;
+        color: #1c1b33;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+      /* Shown until the game's script has started. */
+      #loading {
+        margin: auto;
+        text-align: center;
+        font-weight: 600;
+      }
+      #loading div {
+        width: 36px;
+        height: 36px;
+        margin: 0 auto 12px;
+        border: 4px solid rgba(128, 128, 160, 0.3);
+        border-top-color: #5b4ef0;
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #101123;
+          color: #e8e8f6;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>Sudoku: Logic, No Guessing needs JavaScript to run.</noscript>
+    <div id="root"><div id="loading"><div></div>Loading Sudoku...</div></div>
+  <script src="/play/_expo/static/js/web/index-acacf19ba6d6204b385f2e5b1a32813b.js" defer></script>
+</body>
+</html>
